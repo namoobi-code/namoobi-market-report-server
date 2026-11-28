@@ -1,6 +1,6 @@
 {
- "marker": "202611|931d6e801ada",
- "as_of": "2026-11-12",
+ "marker": "202611|b226e4451b31",
+ "as_of": "2026-11-24",
  "data": {
   "months": [
    "2016-01",
@@ -401,7 +401,7 @@
      55196705,
      71589250,
      61687593,
-     null
+     77400237
     ],
     "pm": [
      36260420,
@@ -802,7 +802,7 @@
      26032876,
      34117231,
      27516060,
-     null
+     38466143
     ],
     "pm": [
      4590675,
@@ -7195,6 +7195,22 @@
     "computer": 1046054,
     "precision": 296063,
     "appliance": 148105
+   },
+   {
+    "yyyymm": "202611",
+    "seq": 2,
+    "period": "01~20",
+    "total": 77400237,
+    "semiconductor": 38466143,
+    "steel": 2857420,
+    "car": 3591810,
+    "petroleum": 4126376,
+    "wireless": 1322671,
+    "ship": 2143821,
+    "autoparts": 1152230,
+    "computer": 3665799,
+    "precision": 658976,
+    "appliance": 373211
    }
   ],
   "latest": {
@@ -7215,12 +7231,27 @@
     "precision": 296063,
     "appliance": 148105
    },
-   "p20": null,
+   "p20": {
+    "yyyymm": "202611",
+    "seq": 2,
+    "period": "01~20",
+    "total": 77400237,
+    "semiconductor": 38466143,
+    "steel": 2857420,
+    "car": 3591810,
+    "petroleum": 4126376,
+    "wireless": 1322671,
+    "ship": 2143821,
+    "autoparts": 1152230,
+    "computer": 3665799,
+    "precision": 658976,
+    "appliance": 373211
+   },
    "pm": null
   },
   "unit": "천 달러",
   "source": "관세청 · data.go.kr(15157908)",
-  "marker": "202611|931d6e801ada",
-  "as_of": "2026-11-11"
+  "marker": "202611|b226e4451b31",
+  "as_of": "2026-11-24"
  }
 }
