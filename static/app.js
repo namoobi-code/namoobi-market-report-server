@@ -4133,18 +4133,32 @@ fetch('/api/apk').then(r=>r.json()).then(rs=>{
         $('ve_hy_n').innerHTML=`최신 <b>${last[0]}</b> — 가산금리 <b>${cur}%p</b> (최근 1년 고점 ${y_hi}%p) → ${lvl}`+
           ` · <span class="note">과거 주가 고점(00.3·07.10·20.2·21.12) 전후 급등 동행 — 점선 마커 · FRED BAMLH0A0HYM2 일별 · 1997~ 풀 히스토리</span>`;
       }
-      /* ① 선행이익 vs KOSPI — 누적 데이터 */
+      /* ① 12개월 선행 순이익 vs KOSPI + ①-2 12MF PER vs KOSPI
+         (2026-12-12 산식 교체) fwd_eps.py 가 종목별 FY 컨센 순이익 스냅샷으로 진짜 12MF 를 계산 — 구 산식(당해연도 PER 역산)은 기사와 금액·방향이 달랐다. */
       if(F&&F.t&&F.t.length){
-        dual('ve_eps',{t:F.t,v:F.e,label:'선행이익(조원)',color:'#c0392b'},
+        const is12=F.method==='12mf';
+        dual('ve_eps',{t:F.t,v:F.e,label:is12?'12MF 순이익(조원)':'선행이익(조원)',color:'#c0392b'},
                       {t:F.t,v:F.kospi,label:'KOSPI',color:'#888'});
-        const i=F.t.length-1;
-        const dirE=F.e.length>=2?(F.e[i]>F.e[i-1]?'상향':F.e[i]<F.e[i-1]?'하향':'유지'):'—';
-        const dirK=F.kospi.length>=2&&F.kospi[i]!=null&&F.kospi[i-1]!=null?(F.kospi[i]>F.kospi[i-1]?'상승':'하락'):'—';
+        if($('ve_per')) dual('ve_per',{t:F.t,v:F.fper,label:'12MF PER(배)',color:'#1d4ed8'},
+                      {t:F.t,v:F.kospi,label:'KOSPI',color:'#888'});
+        const i=F.t.length-1, fd=x=>`${x.slice(0,4)}-${x.slice(4,6)}-${x.slice(6)}`;
+        const at=k=>{ let b=-1; for(let q=0;q<F.t.length;q++){ if(F.t[q]<=k) b=q; } return b; };
+        const chg=(a,b)=>(a!=null&&b)?((a/b-1)*100):null, pf=v=>v==null?'—':`<b class="${v>0?'up':v<0?'dn':''}">${v>0?'+':''}${v.toFixed(1)}%</b>`;
+        const d30=new Date(+F.t[i].slice(0,4),+F.t[i].slice(4,6)-1,+F.t[i].slice(6)); const back=n=>{const x=new Date(d30); x.setDate(x.getDate()-n); return `${x.getFullYear()}${String(x.getMonth()+1).padStart(2,'0')}${String(x.getDate()).padStart(2,'0')}`;};
+        const i1=at(back(30)), i3=at(back(91)), i0=0;
+        const e1=i1>=0?chg(F.e[i],F.e[i1]):null, e3=i3>=0?chg(F.e[i],F.e[i3]):null, k3=i3>=0?chg(F.kospi[i],F.kospi[i3]):null;
         let verdict='';
-        if(dirE==='상향'&&dirK==='하락') verdict=' → <b class="up">주가 조정 + 이익 상향 = 밸류 부담 해소 성격(기사 로직상 기회 신호)</b>';
-        else if(dirE==='하향'&&dirK==='하락') verdict=' → <b class="dn">이익도 하향 = 실적 우려가 실체</b>';
-        $('ve_eps_n').innerHTML=`최신 ${F.t[i]} — 선행이익 <b>${F.e[i]?.toLocaleString()}조</b>(${dirE}) · 선행PER <b>${F.fper[i]}</b> · KOSPI ${F.kospi[i]?.toLocaleString()??'—'}(${dirK}) · 표본 ${F.n[i]}종${verdict}`+
-          `${F.t.length<15?` <span class="note">— 누적 ${F.t.length}일째(개시 2026-08-01) · 추세선은 수 주 축적 후 유의미</span>`:''}`;
+        if(e3!=null&&k3!=null){
+          if(e3>0&&k3<0) verdict=` → <b class="up">이익은 늘고 주가는 빠짐 = PER 하락(몸값이 먼저 빠진 구간)</b>`;
+          else if(e3<0&&k3<0) verdict=` → <b class="dn">이익도 하향 = 실적 우려가 실체</b>`;
+          else if(e3>0&&k3>0) verdict=` → 이익과 주가 동행 상승`;
+          else verdict=` → <b class="dn">이익 하향 속 주가 상승 = 밸류 부담 확대</b>`; }
+        const pmin=Math.min(...F.fper.filter(v=>v!=null)), pmax=Math.max(...F.fper.filter(v=>v!=null));
+        $('ve_eps_n').innerHTML=`최신 ${fd(F.t[i])} — 12MF 순이익 <b>${F.e[i]?.toLocaleString()}조</b> · 1개월 ${pf(e1)} · 3개월 ${pf(e3)} · KOSPI ${F.kospi[i]?.toLocaleString()??'—'} (3개월 ${pf(k3)})${verdict}`+
+          (is12?`<br><span class="note">당해 FY ${F.e_fy0[i]?.toLocaleString()}조 · 내년 FY ${F.e_fy1[i]?.toLocaleString()}조 · 표본 ${F.n[i]}종(KOSPI 중 컨센 보유) · 12MF = 당해·내년 추정 순이익을 남은 기간으로 가중 — 연말에 가까울수록 내년 비중↑ · 수집 ${fd(F.t[i0])}~ (그 전 컨센 스냅샷은 무료 소스에 없음)</span>`:'');
+        if($('ve_per_n')) $('ve_per_n').innerHTML=`최신 ${fd(F.t[i])} — 12MF PER <b>${F.fper[i]}배</b> · 수집 구간 범위 ${pmin}~${pmax}배`+
+          `<br><span class="note">PER = KOSPI 전체 시총(${F.cap_all?.toLocaleString()??'—'}조) ÷ 12MF 순이익. 과거 시총은 저장돼 있지 않아 지수 비례로 환산(E). 적자 추정 기업은 이익에서 차감, 컨센 없는 기업은 이익 0 으로 들어가 PER 을 약간 높이는 방향. `+
+          `<b>증권사·언론이 쓰는 PER 과 수준이 다를 수 있다</b> — 집계 기관(대상 종목·지주사 중복·우선주 포함 여부)에 따라 달라지며, 참고로 MSCI Korea 선행 PER 은 아래 밸류 표 참조. 장기 최저·평균 비교는 이 수집 구간(4개월)으로는 불가.</span>`;
       } else { $('ve_eps_n').textContent='수집 전 — 매일 16:20 누적 시작'; }
       /* ② DDR5 vs KOSPI — DDR5 시계열 + ECOS KOSPI 이력 */
       if(D&&D.data&&F&&F.kospi_hist){
@@ -4194,7 +4208,7 @@ fetch('/api/apk').then(r=>r.json()).then(rs=>{
       const mom=(t,e,label)=>{ if(!t||!e||e.length<2) return null;
         const i=e.length-1, j=Math.max(0,i-63); const full=i-j>=63;
         return {label,cur:(e[i]/e[j]-1)*100,from:t[j],to:t[i],full,series:e.map((v,k)=>k>=63?(v/e[k-63]-1)*100:null)}; };
-      const K=mom(F.t,F.e,'한국(KOSPI200 프록시)'), U=F.us?mom(F.us.t,F.us.e,'미국(S&P 상위500 프록시)'):null;
+      const K=mom(F.t,F.e,'한국(KOSPI 12MF 순이익)'), U=F.us?mom(F.us.t,F.us.e,'미국(S&P 상위500 프록시)'):null;
       const row=m=>m?`<tr><td style="${TD}text-align:left"><b>${m.label}</b></td><td style="${TD}"><b class="${m.cur>0?'up':'dn'}">${m.cur>0?'+':''}${m.cur.toFixed(1)}%</b></td><td style="${TD}color:#64748b">${m.from}→${m.to}${m.full?'':' <span style="color:#c47b1e">(63거래일 미만 — 시작일 대비)</span>'}</td></tr>`:'';
       mb.innerHTML=`<table style="border-collapse:collapse;font-size:12.5px;background:#fff"><thead><tr><th style="${TD}text-align:left">시장</th><th style="${TD}">선행이익 3M Δ</th><th style="${TD}">구간</th></tr></thead><tbody>${row(K)}${row(U)}</tbody></table>
         <div class="note" style="margin-top:4px">블룸버그 [표3] '이익전망 상향률(3개월 전 대비)' 재현 — 자체 집계(네이버·야후 컨센 선행PER 시총가중, 매일 누적). 한국 개시 2026-08-01 · 미국 2026-09-20 → 정식 3개월 비교는 각각 11월·12월부터. 한국 이익모멘텀이 +80%대에서 꺾이는 중(8월말 +45%)이 기사 포인트 — 우리 시계열은 그 꺾임 이후 구간부터 기록된다</div>`;

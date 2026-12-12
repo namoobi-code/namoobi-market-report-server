@@ -2508,9 +2508,15 @@
   <h2 id="s_veps">3.1.15 선행 EPS·신용잔고·HY스프레드·DDR5 vs 지수<em>기사식 이중축 오버레이 · x축=연도(전기간) — 선행이익=자체 집계(네이버 컨센서스, 매일 16:20 누적) · DDR5=매일 수집 현물가 · KOSPI=ECOS</em></h2>
   <div class="grid g2">
     <div class="box" style="padding:12px 14px">
-      <b style="font-size:13px">12개월 선행이익(자체 프록시) vs KOSPI <span class="note">(좌: 조원 · 우: pt)</span></b>
+      <b style="font-size:13px">코스피 12개월 선행(12MF) 순이익 vs KOSPI <span class="note">(좌: 조원 · 우: pt)</span></b>
       <canvas id="ve_eps" style="width:100%;height:250px"></canvas>
       <div class="note" id="ve_eps_n" style="margin-top:4px;line-height:1.6"></div>
+    </div>
+    <!-- (2026-12-12) 12MF PER vs KOSPI — fwd_eps.py 신 산식 -->
+    <div class="box" style="padding:12px 14px">
+      <b style="font-size:13px">코스피 12MF PER vs KOSPI <span class="note">(좌: 배 · 우: pt)</span></b>
+      <canvas id="ve_per" style="width:100%;height:250px"></canvas>
+      <div class="note" id="ve_per_n" style="margin-top:4px;line-height:1.6"></div>
     </div>
     <div class="box" style="padding:12px 14px">
       <b style="font-size:13px">미국 신용잔고 증가율 vs S&P500 <span class="note">(FINRA 월간 · 좌: YoY% · 우: pt)</span></b>
@@ -2604,7 +2610,7 @@
   <div id="lg_err"></div>
 </div></div>
 <!-- (2026-08-05) ?v= 캐시버스터 — 배포 시 날짜를 올려야 브라우저가 새 JS를 받는다 -->
-<script src="/app.js?v=11172350"></script>
+<script src="/app.js?v=12121100"></script>
 <script src="/etf.js?v=20260811s"></script><!-- (2026-07-26) ETF 스크리너 -->
 <script src="/sub.js?v=09221100"></script><!-- (2026-08-16) 청약 탭 (namoobi 로그인 시) -->
 <script src="/pf.js?v=20260826g"></script><!-- (2026-08-22) Portfolio 탭 -->

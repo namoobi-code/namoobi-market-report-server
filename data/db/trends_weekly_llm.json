@@ -1,59 +1,59 @@
 {
- "asof": "2026-11-13",
- "week": "2026년 11월 2주",
- "note": "서버 실데이터(구글·유튜브 랭킹, 네이버 5년 추이) + 웹 리서치. 근거 없는 배경은 '미확인'으로 표기. 서버 weekly 랭킹은 등장일수 1~2일로 변별력 낮음.",
+ "asof": "2026-12-05",
+ "week": "2026년 12월 1주",
+ "note": "서버 실데이터(구글·유튜브 랭킹·뉴스 매핑, 네이버 5년 추이, asof 2026-12-04 05:50) + 웹 리서치. 근거 없는 배경은 '미확인'으로 표기. 서버 weekly 랭킹은 등장일수 1~2일로 변별력 낮음. 서버 주소는 161.33.190.254 사용(141.147.160.13은 접속 타임아웃).",
  "kr": {
   "title": "🇰🇷 인스타 주간 트렌드 (한국)",
   "items": [
    [
-    "하겠습니다 안 하겠습니다",
-    "면접 전 포기↔진행을 번복한 문자 캡처에서 나온 결정장애 텍스트 밈 (출처: 위픽 밈 아카이브, 최신 갱신 2026.09 — 이번 주 신규 집계는 확인 못함)",
-    "https://www.instagram.com/explore/tags/%ED%95%98%EA%B2%A0%EC%8A%B5%EB%8B%88%EB%8B%A4%EC%95%88%ED%95%98%EA%B2%A0%EC%8A%B5%EB%8B%88%EB%8B%A4/"
+    "젓가락워킹 챌린지",
+    "젓가락을 모델처럼 걷게 연출하는 소품 챌린지 (출처: 위픽 밈 아카이브(최종 갱신 2026.09.04 — 이번 주 신규 집계 미확인))",
+    "https://www.instagram.com/explore/tags/%EC%A0%93%EA%B0%80%EB%9D%BD%EC%9B%8C%ED%82%B9%EC%B1%8C%EB%A6%B0%EC%A7%80/"
    ],
    [
-    "고맙투우사 챌린지",
-    "일본 COWCOW 영상 기반 말장난+몸개그 상황극 챌린지 (출처: 위픽 밈 아카이브, 최신 갱신 2026.09 — 이번 주 신규 집계는 확인 못함)",
-    "https://www.instagram.com/explore/tags/%EA%B3%A0%EB%A7%99%ED%88%AC%EC%9A%B0%EC%82%AC/"
+    "김동현 밈(매미킴)",
+    "담담하게 반복되는 말투가 유행한 밈 (출처: 위픽 밈 아카이브(최종 갱신 2026.09.04 — 이번 주 신규 집계 미확인))",
+    "https://www.instagram.com/explore/tags/%EA%B9%80%EB%8F%99%ED%98%84%EB%B0%88/"
    ],
    [
-    "누가 돌아왔게",
-    "과장된 상황극 대사 밈 — 2차 창작 확산형 (출처: 위픽 밈 아카이브, 최신 갱신 2026.09 — 이번 주 신규 집계는 확인 못함)",
-    "https://www.instagram.com/explore/tags/%EB%88%84%EA%B0%80%EB%8F%8C%EC%95%84%EC%99%94%EA%B2%8C/"
+    "장시간 비행 밈",
+    "비행기 옆자리를 고르는 과몰입형 밸런스 게임 — 연말 여행 수요 시즌과 맞물림 (출처: 위픽 밈 아카이브(최종 갱신 2026.09.04 — 이번 주 신규 집계 미확인))",
+    "https://www.instagram.com/explore/tags/%EC%9E%A5%EC%8B%9C%EA%B0%84%EB%B9%84%ED%96%89/"
    ],
    [
-    "거제 야호",
-    "리센느 미나미 영상발 무맥락 당당 인사 밈 (출처: 위픽 밈 아카이브, 최신 갱신 2026.09 — 이번 주 신규 집계는 확인 못함)",
-    "https://www.instagram.com/explore/tags/%EA%B1%B0%EC%A0%9C%EC%95%BC%ED%98%B8/"
+    "윤정아~ 왜요쌤~ 챌린지",
+    "영혼 없는 춤으로 유명해진 챌린지 (출처: 위픽 밈 아카이브(최종 갱신 2026.09.04 — 이번 주 신규 집계 미확인))",
+    "https://www.instagram.com/explore/tags/%EC%9C%A4%EC%A0%95%EC%95%84%EC%99%9C%EC%9A%94%EC%8C%A4/"
    ],
    [
-    "그린그린 레드레드",
-    "좋은 건 그린, 별로인 건 레드로 감정을 표현 (출처: 위픽 밈 아카이브, 최신 갱신 2026.09 — 이번 주 신규 집계는 확인 못함)",
-    "https://www.instagram.com/explore/tags/%EA%B7%B8%EB%A6%B0%EA%B7%B8%EB%A6%B0%EB%A0%88%EB%93%9C%EB%A0%88%EB%93%9C/"
+    "난리자베스",
+    "'난리'+'엘리자베스' 호들갑 감정 표현 텍스트 밈 (출처: 위픽 밈 아카이브(최종 갱신 2026.09.04 — 이번 주 신규 집계 미확인))",
+    "https://www.instagram.com/explore/tags/%EB%82%9C%EB%A6%AC%EC%9E%90%EB%B2%A0%EC%8A%A4/"
    ],
    [
-    "셋로그 챌린지",
-    "친구들과 같은 시간대 일상을 화면 분할로 공유하는 우정 브이로그 (출처: 위픽 밈 아카이브, 최신 갱신 2026.09 — 이번 주 신규 집계는 확인 못함)",
-    "https://www.instagram.com/explore/tags/%EC%85%8B%EB%A1%9C%EA%B7%B8/"
+    "단어 리듬 게임 챌린지",
+    "4박자 리듬에 맞춘 글로벌 숏폼 챌린지 (출처: 위픽 밈 아카이브(최종 갱신 2026.09.04 — 이번 주 신규 집계 미확인))",
+    "https://www.instagram.com/explore/tags/%EB%8B%A8%EC%96%B4%EB%A6%AC%EB%93%AC%EA%B2%8C%EC%9E%84/"
    ],
    [
-    "간바레 챌린지",
-    "3분할 화면에서 귀여운 응원 포즈를 취하는 숏폼 (출처: 위픽 밈 아카이브, 최신 갱신 2026.09 — 이번 주 신규 집계는 확인 못함)",
-    "https://www.instagram.com/explore/tags/%EA%B0%84%EB%B0%94%EB%A0%88%EC%B1%8C%EB%A6%B0%EC%A7%80/"
+    "GPT 밈",
+    "챗GPT 특유의 과잉 공감 말투를 풍자 — AI 서비스 대중화 신호 (출처: 위픽 밈 아카이브(최종 갱신 2026.09.04 — 이번 주 신규 집계 미확인))",
+    "https://www.instagram.com/explore/tags/GPT%EB%B0%88/"
    ],
    [
-    "냐냐냥 밈",
-    "궁금증 유발→댓글 참여 유도형 포맷 (출처: 위픽 밈 아카이브, 최신 갱신 2026.09 — 이번 주 신규 집계는 확인 못함)",
-    "https://www.instagram.com/explore/tags/%EB%83%90%EB%83%90%EB%83%A5/"
+    "도마도마 챌린지",
+    "브라질 펑크 곡에서 시작해 한국으로 넘어온 챌린지 (출처: 위픽 밈 아카이브(최종 갱신 2026.09.04 — 이번 주 신규 집계 미확인))",
+    "https://www.instagram.com/explore/tags/%EB%8F%84%EB%A7%88%EB%8F%84%EB%A7%88%EC%B1%8C%EB%A6%B0%EC%A7%80/"
    ],
    [
-    "장항준적 사고",
-    "초긍정 마이웨이 마인드셋 밈 — 자기효능감 소비 코드 (출처: 위픽 밈 아카이브, 최신 갱신 2026.09 — 이번 주 신규 집계는 확인 못함)",
-    "https://www.instagram.com/explore/tags/%EC%9E%A5%ED%95%AD%EC%A4%80%EC%A0%81%EC%82%AC%EA%B3%A0/"
+    "갑차기스러운데",
+    "'갑작스러운데' 오타에서 나온 텍스트 밈 (출처: 위픽 밈 아카이브(최종 갱신 2026.09.04 — 이번 주 신규 집계 미확인))",
+    "https://www.instagram.com/explore/tags/%EA%B0%91%EC%B0%A8%EA%B8%B0%EC%8A%A4%EB%9F%AC%EC%9A%B4%EB%8D%B0/"
    ],
    [
-    "과자 사진 꾸미기",
-    "과자 포장지 글자를 조합해 메시지를 만드는 SNS 트렌드 (출처: 위픽 밈 아카이브, 최신 갱신 2026.09 — 이번 주 신규 집계는 확인 못함)",
-    "https://www.instagram.com/explore/tags/%EA%B3%BC%EC%9E%90%EC%82%AC%EC%A7%84%EA%BE%B8%EB%AF%B8%EA%B8%B0/"
+    "개웃겨서 도티 낳음",
+    "'입덕'→'입덧' 오타에서 확산한 밈 (출처: 위픽 밈 아카이브(최종 갱신 2026.09.04 — 이번 주 신규 집계 미확인))",
+    "https://www.instagram.com/explore/tags/%EA%B0%9C%EC%9B%83%EA%B2%A8%EC%84%9C%EB%8F%84%ED%8B%B0%EB%82%B3%EC%9D%8C/"
    ]
   ]
  },
@@ -61,146 +61,146 @@
   "title": "🌎 인스타 주간 트렌드 (글로벌)",
   "items": [
    [
-    "Housewife (Tate McRae)",
-    "듀오 댄스 루틴 — 강사 시범 후 수강생 합류형 — 연말 시즌 광고·리테일 소재로 연결 (SocialPilot, 10/31~11/10 집계)",
-    "https://www.socialpilot.co/blog/instagram-trends"
+    "Deck The Halls (Jazz) — Global Genius",
+    "1위 오디오(Peak). 호텔 데코·홀리데이 경품·트리 판매장 등 브랜드 홀리데이 게시물 (SocialPilot, 12/2~12/10 집계)",
+    "https://www.socialpilot.co/blog/instagram-reels-trends"
    ],
    [
-    "Angel of My Dreams (JADE)",
-    "여행지·호텔·반지 언박싱 몽환 POV — 연말 시즌 광고·리테일 소재로 연결 (SocialPilot, 10/31~11/10 집계)",
-    "https://www.socialpilot.co/blog/instagram-trends"
+    "white xmas — Sabrina Carpenter",
+    "연말 세일·할인 공지·경품 이벤트용 (Peak) (SocialPilot, 12/2~12/10 집계)",
+    "https://www.socialpilot.co/blog/instagram-reels-trends"
    ],
    [
-    "November Rain (Guns N' Roses)",
-    "시네마틱 여행 몽타주·'그때 vs 지금' 향수 편집, 매년 11월 재등장 — 연말 시즌 광고·리테일 소재로 연결 (SocialPilot, 10/31~11/10 집계)",
-    "https://www.socialpilot.co/blog/instagram-trends"
+    "Vogue — Madonna",
+    "살롱 변신·코디 로테이션용 (Rising) (SocialPilot, 12/2~12/10 집계)",
+    "https://www.socialpilot.co/blog/instagram-reels-trends"
    ],
    [
-    "All I Want for Christmas Is You (Mariah Carey)",
-    "연말 예약 푸시·'it's time' 카운트다운 게시물 — 연말 시즌 광고·리테일 소재로 연결 (SocialPilot, 10/31~11/10 집계)",
-    "https://www.socialpilot.co/blog/instagram-trends"
+    "Who You Share it with — Layup",
+    "연말 감사·'올해 배운 것' 회고 게시물 (Peak) (SocialPilot, 12/2~12/10 집계)",
+    "https://www.socialpilot.co/blog/instagram-reels-trends"
    ],
    [
-    "Santa Tell Me (Ariana Grande)",
-    "카운트다운·홀리데이 영화 시즌 게시물 — 연말 시즌 광고·리테일 소재로 연결 (SocialPilot, 10/31~11/10 집계)",
-    "https://www.socialpilot.co/blog/instagram-trends"
+    "Three Hand Jack — Brian Withycombe",
+    "레시피·선물 아이디어 등 포근·실용 클립 (Rising) (SocialPilot, 12/2~12/10 집계)",
+    "https://www.socialpilot.co/blog/instagram-reels-trends"
    ],
    [
-    "Underneath the Tree (Kelly Clarkson)",
-    "데코·트리 스타일링 공개, 쇼핑 링크 연계 — 연말 시즌 광고·리테일 소재로 연결 (SocialPilot, 10/31~11/10 집계)",
-    "https://www.socialpilot.co/blog/instagram-trends"
+    "Christmas Tree Filming Hack (Polar Express 원본음원)",
+    "불을 끄고 노출을 낮춰 조명만 반짝이게 찍는 포맷 — 보석상·트리농장·호텔 활용 (Rising) (SocialPilot, 12/2~12/10 집계)",
+    "https://www.socialpilot.co/blog/instagram-reels-trends"
    ],
    [
-    "Hold On, We're Going Home (Drake)",
-    "공감 코미디 스킷·'한 주 시작' 클립 — 연말 시즌 광고·리테일 소재로 연결 (SocialPilot, 10/31~11/10 집계)",
-    "https://www.socialpilot.co/blog/instagram-trends"
+    "Give Me a Sign (swirlyourwines 원본음원)",
+    "'신호를 달라'→답 공개 구조, 세일 코드·예약 프로모에 사용 (Peak) (SocialPilot, 12/2~12/10 집계)",
+    "https://www.socialpilot.co/blog/instagram-reels-trends"
    ],
    [
-    "Blue Moon (Zara Larsson)",
-    "뷰티·살롱 튜토리얼, 비트당 1스텝 — 연말 시즌 광고·리테일 소재로 연결 (SocialPilot, 10/31~11/10 집계)",
-    "https://www.socialpilot.co/blog/instagram-trends"
+    "This Right Here? 10/10 (neabeauty.ca 원본음원)",
+    "아이템 1개를 10/10으로 평가 — 간식·신제품 런칭용 (Rising) (SocialPilot, 12/2~12/10 집계)",
+    "https://www.socialpilot.co/blog/instagram-reels-trends"
    ],
    [
-    "Dame Hombro (Bulin 47 외)",
-    "단체 어깨 흔들기 댄스, 팀 오프닝용 — 연말 시즌 광고·리테일 소재로 연결 (SocialPilot, 10/31~11/10 집계)",
-    "https://www.socialpilot.co/blog/instagram-trends"
+    "Comment \"December\" to Manifest (Cinnamon Girl 음원)",
+    "댓글 유도형 월초 오프너로 도달 확대 (Peak) (SocialPilot, 12/2~12/10 집계)",
+    "https://www.socialpilot.co/blog/instagram-reels-trends"
    ],
    [
-    "Everlong (Foo Fighters)",
-    "'how it started vs how it's going' 전후 변신 스토리 — 연말 시즌 광고·리테일 소재로 연결 (SocialPilot, 10/31~11/10 집계)",
-    "https://www.socialpilot.co/blog/instagram-trends"
+    "연말 결산(Year-end recap)·숨은 메시지 릴스",
+    "한 해의 교훈·성과·예측을 묶은 회고 포맷과 재시청 유도형 숨은 메시지 릴스 (Mean CEO, 2026-12-01 — SocialPilot 외 보강 소스)",
+    "https://blog.mean.ceo/instagram-trends-december-2026/"
    ]
   ]
  },
  "google_wk": {
   "title": "🔍 구글 주간 해설",
   "kr": {
-   "head": "이번 주는 스포츠·연예 이슈와 증시 변동성 우려('주가 대폭락')가 병존, 뚜렷한 단일 테마는 약함(최고 등장일수 2일)",
+   "head": "이번 주는 젠슨 황 미 상원 청문회·조희대 탄핵 논의 등 정책 이슈와 토트넘·K리그 스포츠가 공존, 단일 테마는 약함(최고 등장일수 2일)",
    "items": [
     [
-     "잠수함(2일 등장)",
-     "주간 유일 2일 등장 키워드. 동반 상위에 해군사관학교 — 해군 관련 이슈로 추정되나 배경 기사는 이번 조사에서 미확인"
+     "젠슨 황(20000+, 최고 검색량)",
+     "미 상원 공개 청문회 중계 영상 보도(YTN 12/4) — AI 반도체 규제·엔비디아 관련 정책 리스크 신호, 반도체·AI 인프라주 변동성 점검 포인트"
     ],
     [
-     "김도영 · kia 타이거즈",
-     "KBO 오프시즌 스토브리그 관심 — 야구 팬덤 검색(배경 기사 미확인)"
+     "토트넘 대 풀럼(5000+) · 토트넘(200+)",
+     "12/4 새벽 3시 EPL 경기 프리뷰(vietnam.vn) 및 손흥민 관련 스퍼스웹 보도 — 스포츠 검색의 중심"
     ],
     [
-     "알테오젠",
-     "바이오 대형주 종목명 검색 — 투자 관심 신호, 개별 이슈는 미확인"
+     "양민혁(500+)",
+     "소속팀 베스테를로가 5경기 무승 끝에 감독 경질(goal.com) — 입지 회복 기대와 병역 관련 발언 논란 보도 병존"
     ],
     [
-     "주가 대폭락",
-     "증시 변동성 우려 검색 — 시장 불안 심리 지표로 모니터링"
+     "탄핵 (주간 2일 등장, 1000+)",
+     "'조희대 탄핵에 무게 싣는 민주당…당내 회의론도'(한겨레) — 사법부 대상 탄핵 논의. 주간 최고 등장일수 키워드 중 하나"
     ],
     [
-     "어 도어",
-     "뉴진스 사태 후 어도어 관련 검색 재부상(이슈 세부 미확인)"
+     "주거 (주간 2일, 1000+)",
+     "IPARK현대산업개발·서울시 주거 취약가구 겨울나기 지원(이데일리) — 단발 지원 기사성 검색"
     ],
     [
-     "카를로스 알카라스",
-     "테니스 ATP 파이널스 시즌 해외 스포츠 관심"
+     "고양이 (주간 2일 등장)",
+     "주간 최고 등장일수 키워드지만 이번 조사에서 배경 기사 미확인"
     ],
     [
-     "신민아",
-     "연예인 인물 검색(세부 이슈 미확인)"
+     "포포투(100+)",
+     "MBC 보도: MVP 후보 김진수·이동경 지지 호소 편지 등장 — K리그 시상 시즌"
     ],
     [
-     "수소 · 옥수수",
-     "에너지/식품 원자재 키워드 — 1일 등장, 단발성 가능"
+     "조명우(200+)",
+     "3쿠션 월드컵 왕중왕 2연패 유력, 후르가다 대회 남기고 2위와 52점차(매경)"
     ],
     [
-     "[오늘 일간] 전현무(1000+)",
-     "동아일보 11/12: 조작 방송 논란으로 대국민 사과, '당분간 DM 안 보겠다'"
+     "슈퍼맨이 돌아왔다(1000+)",
+     "한다감 출산 50일 만에 둘째 계획 언급 기사(머니투데이) — 연예·육아 예능 검색"
     ],
     [
-     "[오늘 일간] 전기(200+)",
-     "한전 3분기 영업익 1조6441억원, 연료·전력구입비 증가로 전년비 71% 감소(이투데이/EKN)"
+     "북악산(1000+)",
+     "배경 기사 서버 데이터에 없음 — 미확인"
     ]
    ]
   },
   "us": {
-   "head": "유럽 축구·ATP 테니스 등 스포츠가 상위권 다수, 세제(2027 tax brackets)와 증시 급락 우려가 경제 신호",
+   "head": "LA 지진·토네이도 등 재난성 검색과 코파 델 레이·NFL 스포츠, 트위치 CEO 사임·Game Awards 등 플랫폼·게임 이슈",
    "items": [
     [
-     "2027 tax brackets",
-     "미 IRS 내년도 세율 구간 발표 시즌 — 가계 세후소득 이슈"
+     "tornado watch(5000+)",
+     "미 텍사스 호수 지역 등 목요일 토네이도 감시 보도(12NewsNow) — 기상 재난성 검색"
     ],
     [
-     "did the stock market crash today",
-     "증시 급락 우려 검색 — 변동성 확대 심리 신호"
+     "earthquake now los angeles / la earthquake now (각 10000+)",
+     "LA 5.0 지진 관련(PopSci 등) — 최고 검색량대 키워드, 캘리포니아 재난 이슈"
     ],
     [
-     "leverkusen / leverkusen vs marseille / celtic vs beşiktaş / monaco vs nordsjælland / toulouse fc",
-     "유럽 클럽대항전 경기 일정 검색 다수 — 주간 US 상위의 절반 이상이 축구"
+     "earthquake now near me(500+)",
+     "캘리포니아 지진 떼 발생 보도(Newsweek)"
     ],
     [
-     "casper ruud",
-     "ATP 파이널스 시즌 테니스 검색"
+     "new twitch ceo(500+)",
+     "로이터 12/2: 트위치 CEO 댄 클랜시, 약 4년 만에 사임 — 후임 관심(아마존 계열 플랫폼 이슈)"
     ],
     [
-     "katseye chicago",
-     "글로벌 K-팝 기반 걸그룹 KATSEYE 시카고 공연 — 미국 내 팬덤 확장 신호"
+     "game awards 2026(500+)",
+     "IGN: 위쳐 4 공개가 The Game Awards 2026에서 예고 — 게임 업계 연말 이벤트 기대"
     ],
     [
-     "newsom",
-     "캘리포니아 주지사 정치 이슈"
+     "amorebieta - osasuna / real jaén vs valencia(각 500+)",
+     "스페인 코파 델 레이 경기 검색 — 축구 검색 다수"
     ],
     [
-     "tilman fertitta",
-     "휴스턴 로키츠 구단주·사업가 관련 검색(세부 미확인)"
+     "animal attack(200+)",
+     "버지니아 캠벨 카운티 개 공격 사망 사건 보도(WDBJ7)"
     ],
     [
-     "zelda switch 2 pro controller",
-     "닌텐도 스위치2 주변기기 관심 — 게임 하드웨어 소비 신호"
+     "newfoundland(500+)",
+     "현지 부고 기사 노출 — 개별 사건성 검색으로 추정"
     ],
     [
-     "[오늘 일간] aaron taylor johnson(1000+)",
-     "영화 'Werwulf'가 강한 R 등급 판정(Bloody Disgusting)"
+     "[주간] kurt russell · goldie hawn 등(각 1일)",
+     "주간 US 랭킹은 전 항목 1일 등장으로 변별력 없음 — NFL·대학풋볼 인물(nick saban, kirk herbstreit, dk metcalf suspension 등)이 다수"
     ],
     [
-     "[오늘 일간] love is blind(1000+)",
-     "넷플릭스 '러브 이즈 블라인드' 결혼 문제가 사업 이슈로 번질 수 있다는 보도(Yahoo)"
+     "[주간] regal cinemas · ncis new york",
+     "영화관·TV 시리즈 검색 — 세부 배경 미확인"
     ]
    ]
   }
@@ -208,169 +208,173 @@
  "youtube_wk": {
   "title": "▶️ 유튜브 주간 해설",
   "kr": {
-   "head": "LCK(8일)가 압도적 1위, 음원 Topic 채널이 상위 다수 — e스포츠·K-팝 중심",
+   "head": "마블 '어벤져스: 둠스데이' 예고편·예매 콘텐츠가 영화 채널 다수를 상위로 — 영화 기대작+음원 Topic 중심",
    "items": [
     [
-     "LCK (8일 등장)",
-     "주간 최다 등장. 젠지가 월즈 결승에서 BLG와 11/15 새벽 4시(KST) 격돌 — 우승 시 창단 첫 월즈 우승(위키트리)"
+     "무비띵크_Movie Think (8일)",
+     "주간 공동 1위. 일간 상위 '어벤져스: 둠스데이' 메인 예고편 나노 분석 4탄 약 102만 조회"
     ],
     [
-     "괴물쥐 유튜브 (7일)",
-     "개인 크리에이터 연속 상위 — 숏폼·예능형 콘텐츠"
+     "괴물쥐 유튜브 (8일)",
+     "개인 크리에이터 연속 상위(콘텐츠 세부 미확인)"
     ],
     [
-     "PAKA (6일)",
-     "오늘 일간 '연옥' 영상 약 40.5만 조회"
+     "저라뎃 JUSTLIKETHAT (7일)",
+     "일간 상위 '멸망전 A조 최종전' 약 34만 조회 — 게임 대회형 콘텐츠"
     ],
     [
-     "RESCENE - Topic (5일)",
-     "리센느 음원 — 인스타 '거제 야호' 밈과 같은 계열(미나미)"
+     "MarvelKorea (6일)",
+     "'어벤져스: 둠스데이' 예매 전쟁 영상 약 41만 조회 — 마블 IP가 무비띵크·MarvelKorea·MovieTrailers로 동시 상위 → 영화 예고편 소비 급증"
     ],
     [
-     "김재원의 즐거운 세상 (5일)",
-     "예능 콘텐츠"
+     "클리드 (6일)",
+     "주간 상위 — 콘텐츠 세부 미확인"
     ],
     [
-     "NCT DREAM - Topic (4일)",
-     "K-팝 음원 채널"
+     "Netflix Korea · tvN DRAMA (각 5일)",
+     "OTT·드라마 공식 채널 상위 — 12월 콘텐츠 라인업 관심"
     ],
     [
-     "HANRORO / Park Jongmin / GIRIBOY - Topic",
-     "음원(Topic) 채널 다수 상위 — 음원 소비 강세"
+     "혜안 (5일)",
+     "주간 상위 — 세부 미확인"
     ],
     [
-     "Netflix Korea (3일)",
-     "콘텐츠 플랫폼 채널"
+     "김채호의 필름찢기 (4일)",
+     "영화 리뷰 채널 — 마블 예고편 열기와 같은 흐름"
     ],
     [
-     "[오늘 일간] Crush - 삐그덕 Live with 조이",
-     "약 202만 조회로 일간 1위권"
+     "MEOMURU · DOKO · ASH ISLAND - Topic (3~4일)",
+     "음원 Topic 채널 다수 상위 — 음원 소비 강세. 일간 1위 CODE KUNST 'Love is Blind (Feat. 정국)' 약 191만 조회"
     ],
     [
-     "[오늘 일간] STUDIO OAK '동절기' 메인 예고",
-     "약 3.4만 조회"
+     "감스트GAMST (일간)",
+     "GTA6 자유모드 영상 약 53만 조회 — GTA VI 미국 출시(11/19, YouTube 블로그)가 한국 게임 콘텐츠에도 파급"
     ]
    ]
   },
   "us": {
-   "head": "게임·라이브 스트리머(CaseOh·Kai Cenat)와 넷플릭스, 연말 시즌 콘텐츠 진입",
+   "head": "크리스마스 음악 채널이 주간 상위를 점령하는 연말 시즌 진입, 게임 크리에이터와 마블 예고편이 뒤따름",
    "items": [
     [
-     "CaseOh (6일)",
-     "게임 스트리머 — 주간 최다 등장 공동 1위"
+     "Christmas Songs and Carols (8일) · Snowlume Christmas Music (7일)",
+     "크리스마스 음악 채널이 주간 1·3위 — 연말 시즌 효과(주간 랭킹 상위 다수)"
     ],
     [
-     "Netflix (6일)",
-     "플랫폼 공식 채널 상시 등장"
+     "Saii Kay (7일) · Jarahn (6일)",
+     "주간 상위 크리에이터 — 세부 미확인"
     ],
     [
-     "Kai Cenat Live (6일)",
-     "라이브 스트리밍 크리에이터 강세"
+     "CaseOh (5일) · CoryxKenshin (4일)",
+     "게임 리액션·스트리머 계열. 일간 CoryxKenshin 'Suzy Says' 약 394만 조회"
     ],
     [
-     "TheBurntPeanut (5일)",
-     "크리에이터 채널"
+     "Marvel Entertainment / IGN — Iron Man 공개 트레일러",
+     "'Marvel's Iron Man' 공개 트레일러 약 181만 조회(일간 상위) — 마블 IP 예고편이 KR·US 동시 상위"
     ],
     [
-     "Flunky - Topic (5일)",
-     "Otendewa(feat. Jammin) 음원 약 8만 조회"
+     "MovieTrailers Entertainment · KinoCheck.com (각 3일)",
+     "예고편 채널 주간 상위 — 영화 기대작 소비"
     ],
     [
-     "Lil Baby / Future - Topic",
-     "미국 힙합 음원 채널"
+     "TheBurntPeanut (5일) · New Rockstars (4일)",
+     "게임 크리에이터 계열 상위(GTA VI 출시 주간 효과로 추정, 직접 근거는 미확인)"
     ],
     [
-     "Winter Glow Christmas (4일)",
-     "연말 시즌 콘텐츠 — 크리스마스 시즌 진입 신호"
+     "CODE KUNST 'Love is Blind (Feat. 정국)' · Anuel AA",
+     "K-팝 음원이 US 일간에도 약 191만 조회로 상위 — 글로벌 K-팝 확산 신호"
     ],
     [
-     "El Trono De Mexico - Topic (4일)",
-     "멕시칸 지역 음악 — 스페인어권 소비"
+     "JNR VIGI - Topic (5일)",
+     "음원 Topic 채널 상위 — 세부 미확인"
     ],
     [
-     "[오늘 일간] Dandy's World 1.0 예고",
-     "11/20 출시 예정, 약 159만 조회"
+     "Papa Meat '(It's Finally Over...)'",
+     "일간 약 137만 조회 — 개인 크리에이터"
     ],
     [
-     "[오늘 일간] Sonic 35주년 애니메이션",
-     "약 18만 조회"
+     "참고: YouTube 공식 US 2026 연말 리포트(12/1)",
+     "트렌드 토픽: 미국 선거·월드컵·GTA VI·ILLIT·KATSEYE·마이클 잭슨·Squishy·Amazing Digital Circus·Backrooms·톰 홀랜드"
     ]
    ]
   }
  },
  "naver_long": {
   "title": "🛒 네이버 쇼핑 장기 해석 (5년 클릭 추이)",
-  "head": "11개 분야 모두 2023.02(일부 2021.11·2023.03) 피크 후 급락 — 플랫폼 트래픽 자체 축소이므로 절대값보다 분야 간 상대 비교가 정보. 최근 12M 평균 대비 3년 전 -68%(도서)~-92%(디지털/가전)",
+  "head": "전 분야가 2023.02(도서 03) 피크 후 급락(3년 전 대비 -70~-91%) — 네이버쇼핑 트래픽 자체 축소(플랫폼 요인)이므로 절대값보다 분야 간 상대 비교가 정보. 도서·패션 계열은 상대적 방어, 디지털/가전·가구·식품은 낙폭 최대",
   "items": [
    [
+    "도서",
+    "최근12M 평균지수 21.6 · 3년 전 동기 대비 -70% · 직전 12M 대비 -63% · 2026.11 지수 11.9 — 12M 평균이 분야 중 가장 높은 지수(21.6)지만 최근 1년 낙폭이 가장 큼 — 수능·연말 계절성 외 구조적 이탈"
+   ],
+   [
     "패션의류",
-    "최근 12M 평균이 3년 전 동기 대비 -76%, 최근 12M 평균 YoY -50% — 분야 중 도서 다음으로 하락 완만(-76%)이나 YoY 하락 큼"
+    "최근12M 평균지수 16.3 · 3년 전 동기 대비 -77% · 직전 12M 대비 -48% · 2026.11 지수 19.2 — 지수 최고 구간은 시리즈 시작월(2021.11) — 이 분야만 피크가 다름. 최근 11월 19.2로 소폭 반등"
    ],
    [
     "패션잡화",
-    "3년 전 대비 -77%, YoY -45%, 피크(2023.02) 대비 -84%"
-   ],
-   [
-    "화장품/미용",
-    "3년 전 대비 -83%, YoY -51%, 피크 대비 -92%"
-   ],
-   [
-    "디지털/가전",
-    "3년 전 대비 -92%로 11개 분야 중 최대 낙폭, 피크 대비 -97%"
-   ],
-   [
-    "가구/인테리어",
-    "3년 전 대비 -86%, 피크 대비 -95%"
-   ],
-   [
-    "출산/육아",
-    "3년 전 대비 -83%, YoY -55%, 전년 10월 대비 -36%로 최근 하락 가팔름"
-   ],
-   [
-    "식품",
-    "3년 전 대비 -85%, YoY -43% (하락폭 비교적 작은 편)"
-   ],
-   [
-    "스포츠/레저",
-    "3년 전 대비 -80%, YoY -46%, 피크 대비 -88%"
-   ],
-   [
-    "생활/건강",
-    "3년 전 대비 -82%, YoY -42%로 YoY 하락 최소"
+    "최근12M 평균지수 15.6 · 3년 전 동기 대비 -77% · 직전 12M 대비 -44% · 2026.11 지수 13.5"
    ],
    [
     "여가/생활편의",
-    "YoY -58%, 전년 10월 대비 -58% — 최근 낙폭 큼"
+    "최근12M 평균지수 10.1 · 3년 전 동기 대비 -79% · 직전 12M 대비 -58% · 2026.11 지수 7.3 — 최근 1년 낙폭 2위(-58%) — 서비스성 소비 이탈 가속"
    ],
    [
-    "도서",
-    "3년 전 대비 -68%(낙폭 최소)이나 YoY -60%, 전년 10월 대비 -75%로 최근 급락"
+    "스포츠/레저",
+    "최근12M 평균지수 12.0 · 3년 전 동기 대비 -80% · 직전 12M 대비 -43% · 2026.11 지수 12.3 — 최근 11월 지수 12.3으로 전월 수준 유지, 분야 중 비교적 방어적"
+   ],
+   [
+    "생활/건강",
+    "최근12M 평균지수 7.8 · 3년 전 동기 대비 -82% · 직전 12M 대비 -39% · 2026.11 지수 7.0"
+   ],
+   [
+    "출산/육아",
+    "최근12M 평균지수 9.6 · 3년 전 동기 대비 -83% · 직전 12M 대비 -54% · 2026.11 지수 9.1"
+   ],
+   [
+    "화장품/미용",
+    "최근12M 평균지수 8.3 · 3년 전 동기 대비 -83% · 직전 12M 대비 -49% · 2026.11 지수 7.0"
+   ],
+   [
+    "식품",
+    "최근12M 평균지수 6.1 · 3년 전 동기 대비 -84% · 직전 12M 대비 -40% · 2026.11 지수 5.3"
+   ],
+   [
+    "가구/인테리어",
+    "최근12M 평균지수 5.4 · 3년 전 동기 대비 -85% · 직전 12M 대비 -43% · 2026.11 지수 4.7"
+   ],
+   [
+    "디지털/가전",
+    "최근12M 평균지수 3.1 · 3년 전 동기 대비 -91% · 직전 12M 대비 -45% · 2026.11 지수 2.7 — 3년 전 대비 낙폭 최대 — 가격비교·쿠팡 등 타 채널 이탈이 가장 심한 분야로 해석"
    ]
   ]
  },
  "season_check": {
-  "checked": "2026-11-13",
-  "found": "신규 없음 — Google Year in Search 2026·YouTube Culture & Trends 2026 신규 발표는 검색에서 확인되지 않음(2025판은 12/5 발표였음, 연말 재확인 필요). trends_annual.json 미갱신."
+  "checked": "2026-12-05",
+  "found": "신규 발견: YouTube US 2026 연말 Culture & Trends(2026-12-01 공식 블로그) — trends_annual.json 카드 추가. 구글 Year in Search 2026은 12/5 기준 발표 확인 못함(폴리마켓 페이지 12/1 기준 미발표, 2025년판은 12/4, 2024년판은 12/11 발표 — 다음 주 재확인). 한국판 구글 올해의 검색어·YouTube 한국 연말결산도 2026판 미확인."
  },
  "sources": [
   [
-   "SocialPilot Instagram Reels Trends (2026-10-30)",
-   "https://www.socialpilot.co/blog/instagram-trends"
+   "SocialPilot Instagram Reels Trends (12/2~12/10)",
+   "https://www.socialpilot.co/blog/instagram-reels-trends"
+  ],
+  [
+   "Mean CEO Instagram Trends December 2026",
+   "https://blog.mean.ceo/instagram-trends-december-2026/"
   ],
   [
    "위픽 밈 아카이브",
    "https://letter.wepick.kr/post/23942"
   ],
   [
-   "위키트리 젠지 vs BLG 월즈 결승",
-   "https://www.wikitree.co.kr/articles/1173443"
+   "YouTube 2026 Top Creators, Songs, Podcasts & Trends",
+   "https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/"
   ],
   [
-   "동아일보 전현무 사과",
-   "https://www.donga.com/news/Culture/article/all/20261112/135011588/1"
+   "Polymarket: Google Year in Search 2026 release",
+   "https://polymarket.com/event/google-year-in-search-2026-released-by"
   ],
   [
-   "서버 /api/db/trends (2026-11-13 05:50)",
+   "서버 /api/db/trends (2026-12-04 05:50)",
    "https://161.33.190.254/api/db/trends"
   ]
  ]

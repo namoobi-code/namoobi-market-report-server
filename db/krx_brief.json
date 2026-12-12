@@ -1,22 +1,22 @@
 {
- "marker": "krx:2026112741|short:202611273S",
- "as_of": "2026-11-28",
+ "marker": "krx:2026121031|short:202612102S",
+ "as_of": "2026-12-11",
  "data": {
   "krx": {
-   "title": "KRX 증시 Brief(2026.11.27)",
-   "date": "2026/11/27 16:15",
-   "att_seq": "2026112741",
+   "title": "KRX 증시 Brief(2026.12.10)",
+   "date": "2026/12/10 16:30",
+   "att_seq": "2026121031",
    "pages": 1,
-   "file_nm": "261127KRXBrief.pdf",
-   "reused": false
+   "file_nm": "261210KRXBrief.pdf",
+   "reused": true
   },
   "short": {
-   "title": "공매도 데일리 브리프('26.11.27)",
-   "date": "2026/11/27 16:11",
-   "att_seq": "202611273S",
+   "title": "공매도 데일리 브리프('26.12.10)",
+   "date": "2026/12/10 15:56",
+   "att_seq": "202612102S",
    "pages": 2,
-   "file_nm": "261127..........��일리브리프.pdf",
-   "reused": false
+   "file_nm": "261210..........��일리브리프.pdf",
+   "reused": true
   }
  }
 }

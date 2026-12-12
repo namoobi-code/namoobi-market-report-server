@@ -1,6 +1,6 @@
 {
- "marker": "2026-11-28",
- "as_of": "2026-11-28",
+ "marker": "2026-12-11",
+ "as_of": "2026-12-11",
  "data": [
   [
    "2026-07-11",
@@ -1671,6 +1671,18 @@
    }
   ],
   [
+   "2026-11-27",
+   {
+    "DDR5 8GB SO-DIMM": 133.0,
+    "DDR4 16GB SO-DIMM": 275.0,
+    "DDR4 8GB SO-DIMM": 148.0,
+    "DDR4 16Gb 2Gx8": 52.0,
+    "DDR4 8Gb 1Gx8": 26.0,
+    "DDR4 4Gb 256Mx16": 15.5,
+    "DDR3 4Gb 256Mx16": 15.2
+   }
+  ],
+  [
    "2026-11-28",
    {
     "DDR5 8GB SO-DIMM": 133.0,
@@ -1680,6 +1692,162 @@
     "DDR4 8Gb 1Gx8": 26.0,
     "DDR4 4Gb 256Mx16": 15.5,
     "DDR3 4Gb 256Mx16": 15.2
+   }
+  ],
+  [
+   "2026-11-29",
+   {
+    "DDR5 8GB SO-DIMM": 133.0,
+    "DDR4 16GB SO-DIMM": 275.0,
+    "DDR4 8GB SO-DIMM": 148.0,
+    "DDR4 16Gb 2Gx8": 52.0,
+    "DDR4 8Gb 1Gx8": 26.0,
+    "DDR4 4Gb 256Mx16": 15.5,
+    "DDR3 4Gb 256Mx16": 15.2
+   }
+  ],
+  [
+   "2026-11-30",
+   {
+    "DDR5 8GB SO-DIMM": 133.0,
+    "DDR4 16GB SO-DIMM": 275.0,
+    "DDR4 8GB SO-DIMM": 148.0,
+    "DDR4 16Gb 2Gx8": 52.0,
+    "DDR4 8Gb 1Gx8": 26.0,
+    "DDR4 4Gb 256Mx16": 15.5,
+    "DDR3 4Gb 256Mx16": 15.2
+   }
+  ],
+  [
+   "2026-12-01",
+   {
+    "DDR5 8GB SO-DIMM": 165.0,
+    "DDR4 16GB SO-DIMM": 310.0,
+    "DDR4 8GB SO-DIMM": 170.0,
+    "DDR4 16Gb 2Gx8": 54.0,
+    "DDR4 8Gb 1Gx8": 27.5,
+    "DDR4 4Gb 256Mx16": 16.0,
+    "DDR3 4Gb 256Mx16": 15.5
+   }
+  ],
+  [
+   "2026-12-02",
+   {
+    "DDR5 8GB SO-DIMM": 165.0,
+    "DDR4 16GB SO-DIMM": 310.0,
+    "DDR4 8GB SO-DIMM": 170.0,
+    "DDR4 16Gb 2Gx8": 54.0,
+    "DDR4 8Gb 1Gx8": 27.5,
+    "DDR4 4Gb 256Mx16": 16.0,
+    "DDR3 4Gb 256Mx16": 15.5
+   }
+  ],
+  [
+   "2026-12-03",
+   {
+    "DDR5 8GB SO-DIMM": 165.0,
+    "DDR4 16GB SO-DIMM": 310.0,
+    "DDR4 8GB SO-DIMM": 170.0,
+    "DDR4 16Gb 2Gx8": 54.0,
+    "DDR4 8Gb 1Gx8": 27.5,
+    "DDR4 4Gb 256Mx16": 16.0,
+    "DDR3 4Gb 256Mx16": 15.5
+   }
+  ],
+  [
+   "2026-12-04",
+   {
+    "DDR5 8GB SO-DIMM": 165.0,
+    "DDR4 16GB SO-DIMM": 310.0,
+    "DDR4 8GB SO-DIMM": 170.0,
+    "DDR4 16Gb 2Gx8": 54.0,
+    "DDR4 8Gb 1Gx8": 27.5,
+    "DDR4 4Gb 256Mx16": 16.0,
+    "DDR3 4Gb 256Mx16": 15.5
+   }
+  ],
+  [
+   "2026-12-05",
+   {
+    "DDR5 8GB SO-DIMM": 165.0,
+    "DDR4 16GB SO-DIMM": 310.0,
+    "DDR4 8GB SO-DIMM": 170.0,
+    "DDR4 16Gb 2Gx8": 54.0,
+    "DDR4 8Gb 1Gx8": 27.5,
+    "DDR4 4Gb 256Mx16": 16.0,
+    "DDR3 4Gb 256Mx16": 15.5
+   }
+  ],
+  [
+   "2026-12-06",
+   {
+    "DDR5 8GB SO-DIMM": 165.0,
+    "DDR4 16GB SO-DIMM": 310.0,
+    "DDR4 8GB SO-DIMM": 170.0,
+    "DDR4 16Gb 2Gx8": 54.0,
+    "DDR4 8Gb 1Gx8": 27.5,
+    "DDR4 4Gb 256Mx16": 16.0,
+    "DDR3 4Gb 256Mx16": 15.5
+   }
+  ],
+  [
+   "2026-12-07",
+   {
+    "DDR5 8GB SO-DIMM": 165.0,
+    "DDR4 16GB SO-DIMM": 310.0,
+    "DDR4 8GB SO-DIMM": 170.0,
+    "DDR4 16Gb 2Gx8": 54.0,
+    "DDR4 8Gb 1Gx8": 27.5,
+    "DDR4 4Gb 256Mx16": 16.0,
+    "DDR3 4Gb 256Mx16": 15.5
+   }
+  ],
+  [
+   "2026-12-08",
+   {
+    "DDR5 8GB SO-DIMM": 165.0,
+    "DDR4 16GB SO-DIMM": 310.0,
+    "DDR4 8GB SO-DIMM": 170.0,
+    "DDR4 16Gb 2Gx8": 54.0,
+    "DDR4 8Gb 1Gx8": 27.5,
+    "DDR4 4Gb 256Mx16": 16.0,
+    "DDR3 4Gb 256Mx16": 15.5
+   }
+  ],
+  [
+   "2026-12-09",
+   {
+    "DDR5 8GB SO-DIMM": 165.0,
+    "DDR4 16GB SO-DIMM": 310.0,
+    "DDR4 8GB SO-DIMM": 170.0,
+    "DDR4 16Gb 2Gx8": 54.0,
+    "DDR4 8Gb 1Gx8": 27.5,
+    "DDR4 4Gb 256Mx16": 16.0,
+    "DDR3 4Gb 256Mx16": 15.5
+   }
+  ],
+  [
+   "2026-12-10",
+   {
+    "DDR5 8GB SO-DIMM": 165.0,
+    "DDR4 16GB SO-DIMM": 310.0,
+    "DDR4 8GB SO-DIMM": 170.0,
+    "DDR4 16Gb 2Gx8": 54.0,
+    "DDR4 8Gb 1Gx8": 27.5,
+    "DDR4 4Gb 256Mx16": 16.0,
+    "DDR3 4Gb 256Mx16": 15.5
+   }
+  ],
+  [
+   "2026-12-11",
+   {
+    "DDR5 8GB SO-DIMM": 165.0,
+    "DDR4 16GB SO-DIMM": 310.0,
+    "DDR4 8GB SO-DIMM": 170.0,
+    "DDR4 16Gb 2Gx8": 54.0,
+    "DDR4 8Gb 1Gx8": 27.5,
+    "DDR4 4Gb 256Mx16": 16.0,
+    "DDR3 4Gb 256Mx16": 15.5
    }
   ]
  ]
