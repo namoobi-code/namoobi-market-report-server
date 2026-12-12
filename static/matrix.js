@@ -42,9 +42,10 @@ function now(){
       <div class="note">지금 시장환경 <span style="font-size:10.5px">${E(D.as_of)}</span></div>
       <div style="font-size:26px;font-weight:900;color:${COL[R.k]};line-height:1.2">${E(R.label)}${R.mixed?' <span style="font-size:14px;color:#ca8a04">· 혼조</span>':''}</div>
       <div style="font-size:12.5px;margin:4px 0 10px;line-height:1.5">${st}</div>
+      ${R.warn?`<div style="font-size:12.5px;margin:-4px 0 10px;padding:6px 10px;background:#fffbeb;border:1px solid #fde68a;border-radius:6px;line-height:1.5">⚠ ${E(R.warn)}</div>`:''}
       <div style="display:flex;gap:10px;margin-bottom:8px;font-size:12.5px"><div style="border:1px solid #e2e8f0;border-radius:8px;padding:6px 12px;background:#fff">성장·위험선호 <b style="font-size:17px;color:${R.G>0?'#16a34a':R.G<0?'#dc2626':'#475569'}">${R.G>0?'+':''}${R.G}</b><span class="note"> /5</span></div><div style="border:1px solid #e2e8f0;border-radius:8px;padding:6px 12px;background:#fff">물가·금리 <b style="font-size:17px;color:${R.I>0?'#dc2626':R.I<0?'#0ea5e9':'#475569'}">${R.I>0?'+':''}${R.I}</b><span class="note"> /5</span></div></div>
       <div class="note" style="margin-bottom:2px">4개 환경 적합도</div>${bars}
-      <div class="note" style="font-size:11px;margin-top:6px;line-height:1.5">적합도: 회복 = 성장 − 0.5×|물가| · 금리 하락 = −물가 + 0.3×성장(성장이 음수면 그대로 감점) · 고금리 = 물가 · 침체 = −성장. 가장 높은 환경을 고르고 1.5 미만이면 '혼조'.</div></div>
+      <div class="note" style="font-size:11px;margin-top:6px;line-height:1.5">적합도: 회복 = 성장 − 0.5×|물가| · 금리 하락 = −물가 + 0.3×성장(성장이 음수면 그대로 감점) · 고금리 = 물가 · 침체 = −성장. 기준금리가 인상 중이면 금리 하락 −1.5, 인하 중이면 고금리 −1.5. 가장 높은 환경을 고르고 1.5 미만이면 '혼조'.</div></div>
     <div style="flex:1;min-width:280px">${quad()}<div class="note" style="font-size:11px;margin-top:3px">회색 점 = 최근 6개월 월말 위치 → 지금</div></div></div>`;
 }
 function mtx(){

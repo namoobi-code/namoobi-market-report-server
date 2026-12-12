@@ -114,9 +114,14 @@ def score(X, d, fut_bp=None):
     G = sum(x["s"] for x in F if x["axis"] == "G"); I = sum(x["s"] for x in F if x["axis"] == "I")
     return G, I, F
 
-def pick(G, I):
+def pick(G, I, pol=0):
+    """pol = 기준금리 항목 점수(+1 인상 중·인상 반영 / −1 인하). (2026-12-12 사용자 지적 "기준금리 인상했는데 금리 하락이 맞나")
+       중앙은행이 올리는 중이면 '금리 하락' 환경이라 부를 수 없다 → 금리하락 적합도 −1.5, 반대로 인하 중인데 '고금리'도 −1.5.
+       실측: 2013~ 167개월 중 '금리하락 판정 & 인상 중'은 한국 2개월(2019-01·2026-10)뿐 — 과거 판정은 거의 안 바뀌고 지금 같은 엇갈림만 '혼조'로 내려간다."""
     # 금리하락(dis)은 성장이 버텨 줄 때만 — G<0 이면 G 를 그대로 감점(1차 실측: 감점이 약해 2013~ 침체 판정이 2개월뿐, 2020-03 급락도 '금리 하락'으로 분류됐다)
     fits = {"ref": I, "rsk": -G, "dis": -I + (0.3 * G if G >= 0 else G), "rec": G - 0.5 * abs(I)}
+    if pol > 0: fits["dis"] -= 1.5
+    if pol < 0: fits["ref"] -= 1.5
     best = max(fits, key=lambda k: (fits[k], -list(fits).index(k)))      # 동률이면 dict 순서(ref>rsk>dis>rec)
     order = sorted(fits, key=lambda k: -fits[k])
     return best, {k: round(v, 2) for k, v in fits.items()}, fits[best] < 1.5, order[1]
@@ -213,7 +218,8 @@ def build(tag, scorer, X, assets, extra_today, note, asset_names):
     """공통: 오늘 판정 + 2013~ 월말 소급 타임라인 + 동행/이후 3개월 백테스트"""
     today = date.today().isoformat()
     G, I, F = scorer(X, today, extra_today)
-    best, fits, mixed, second = pick(G, I)
+    pol = next((f["s"] for f in F if f["k"] in ("dff", "base")), 0)
+    best, fits, mixed, second = pick(G, I, pol)
     tie = (max(fits.values()) - sorted(fits.values())[-2]) < 0.5      # 1·2위 적합도가 붙어 있으면 어느 쪽이라 말하기 어렵다
     tl = []; cur = date.today(); y, m = 2013, 1
     while True:
@@ -221,7 +227,7 @@ def build(tag, scorer, X, assets, extra_today, note, asset_names):
         if me >= cur: break
         ds = me.isoformat()
         try:
-            g, i, _f = scorer(X, ds); b, _ft, mx, _s = pick(g, i)
+            g, i, _f = scorer(X, ds); b, _ft, mx, _s = pick(g, i, next((f["s"] for f in _f if f["k"] in ("dff", "base")), 0))
             row = {"d": ds[:7], "k": b, "G": g, "I": i, "mix": mx}
             fwd = (me + timedelta(days=91)).isoformat(); bk = (me - timedelta(days=91)).isoformat()
             for a, s in assets.items():
@@ -254,6 +260,13 @@ def build(tag, scorer, X, assets, extra_today, note, asset_names):
     if mixed and tie and tl:      # 혼조+동률이면 임의로 고르지 않고 직전 월의 환경을 '유지 추정'으로 표시
         best = tl[-1]["k"]; carried = True
         second = next(k for k in sorted(fits, key=lambda k: -fits[k]) if k != best)
+    # 정책금리와 시장금리가 엇갈릴 때 안내 문구
+    warn = None
+    mk = {f["k"]: f for f in F}
+    if pol > 0 and I < 0:
+        warn = "기준금리는 인상 중인데 시장금리·물가 지표는 내려가는 중입니다 — 시장이 '인상 막바지'를 먼저 반영하는 구간. 중앙은행이 실제로 멈추기 전까지는 '금리 하락' 환경으로 확정하지 않습니다(적합도 −1.5)."
+    elif pol < 0 and I > 0:
+        warn = "기준금리는 인하 중인데 시장금리·물가 지표는 오르는 중입니다 — '고금리' 환경으로 확정하지 않습니다(적합도 −1.5)."
     streak = 1
     for r in reversed(tl):
         if r["k"] == best: streak += 1
@@ -267,7 +280,7 @@ def build(tag, scorer, X, assets, extra_today, note, asset_names):
         for k, o in bt.items():
             log(f"   [{lab}] {REG[k]:<13} n={o['n']:>3} " + " ".join(f"{a} {o[pre+a]['avg']:+.1f}%/{o[pre+a]['hit']}%" for a in AK if pre + a in o))
     log("   전체 " + " ".join(f"{a} {v['avg']:+.1f}%/{v['hit']}%" for a, v in base.items()))
-    return {"regime": {"k": best, "label": REG[best], "mixed": mixed, "second": second, "G": G, "I": I, "fits": fits, "streak": streak, "carried": carried},
+    return {"regime": {"k": best, "label": REG[best], "mixed": mixed, "second": second, "G": G, "I": I, "fits": fits, "streak": streak, "carried": carried, "pol": pol, "warn": warn},
             "feats": F, "timeline": tl[-60:], "backtest": bt, "base": base, "bt_from": tl[0]["d"] if tl else None, "bt_n": len(tl), "now_ret": now_ret, "note": note, "assets": asset_names}
 
 NOTE0 = "임계값은 통상 기준으로 사전에 정했고, 백테스트를 본 뒤 고친 것은 '성장 음수일 때 금리하락 감점' 1건(침체가 전혀 안 잡히던 논리 오류). 3개월(91일) 기준, 월말 표본이라 구간이 겹친다. "
